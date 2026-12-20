@@ -36,7 +36,7 @@
 1. Скачайте `stationLogos_MASTER_RU_BLR_5themes.zip` из раздела **Releases** и распакуйте на компьютере.
 2. Перемонтировать раздел на запись mount -o remount,rw /mnt/mmc_ovip
 3. Сделать резервную копию /mnt/mmc_ovip/media/datastore/radio/stationLogos
-4. Скопируйте `PI_Code_List.csv` и содержимое выбранной темы папки `RUS/` и `BLR/`) в /mnt/mmc_ovip/media/datastore/radio/stationLogoschmod
+4. Скопируйте `PI_Code_List.csv` и содержимое выбранной темы папки `RUS/` и `BLR/`) в /mnt/mmc_ovip/media/datastore/radio/stationLogos
 
 ## Нюансы
 
